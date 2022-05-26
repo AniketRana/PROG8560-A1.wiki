@@ -5,7 +5,7 @@ Welcome to the PROG8560-A1 wiki!
 
 ->  Everyone on the internet has access to public repositories. Private repositories are only accessible to you, people with whom you have explicitly shared access, and, in the case of organization repositories, specific organization members.
 
-## why a CAPSTONE customer might want you to use a private repository rather than a public one ?
+## Why a CAPSTONE customer might want you to use a private repository rather than a public one ?
 
 The goal of private repositories is to save your code without exposing it to the public. Such as software's that are currently proprietary to you and that you do not wish to share. In essence, it's just a place to store your private code in a remote repository.
 
